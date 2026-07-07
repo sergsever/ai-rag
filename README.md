@@ -1,1 +1,2 @@
-# ai-rag
+# ai-rag langchain
+## from habr article 
